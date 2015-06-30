@@ -1,6 +1,6 @@
 #LAN.Core.Eventing.SignalR#
 ##3.0.0.0##
-`ISignalRGroupRegistrar` -> `IGroupRegistrar` - Moved to the Core project for consistency.
+`ISignalRGroupRegistrar` renamed `IGroupRegistrar` and moved to the `LAN.Core.Eventing` for consistency.
 
 Signature of `IGroupRegistrar` has changed to provide principle instead of the `userName`.  You can get some help with casting if you inherit from `GroupRegistrarBase<TPrinciple>`
 
