@@ -1,4 +1,9 @@
 #LAN.Core.Eventing.SignalR#
+##3.1.0.0##
+Changed signature of all `IMessagingContext` members to have generic type, to allow for better targeting with Moq and other Mocking libraries.
+
+Added `AssociatedEventName` property to the `SignalRExceptionEventArgs`, "OnConnected" and "OnDisconnected" are the value found when the exception occurred outside of the context of event processing.
+
 ##3.0.0.0##
 `ISignalRGroupRegistrar` renamed `IGroupRegistrar` and moved to the `LAN.Core.Eventing` for consistency.
 
