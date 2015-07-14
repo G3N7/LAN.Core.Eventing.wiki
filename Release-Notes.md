@@ -1,4 +1,7 @@
 #LAN.Core.Eventing.SignalR#
+##3.1.1.0##
+Adding a bunch XML of documentation, for better intellisense.
+
 ##3.1.0.0##
 Changed signature of all `IMessagingContext` members to have generic type, to allow for better targeting with Moq and other Mocking libraries.
 
